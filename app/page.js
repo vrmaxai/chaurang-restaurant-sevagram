@@ -53,7 +53,7 @@ const CLIENT_CONFIG = {
   logoInitials: "CR",
   // TODO: yahan client ka asli Google write-review link / Place ID replace kar sakte hain
   googleReviewUrl:
-    "https://search.google.com/local/writereview?placeid=REPLACE_WITH_CLIENT_PLACE_ID",
+    "https://search.google.com/local/writereview?placeid=ChIJA9S0_eF_1DsREwGeL_60G3I",
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Chaurang+Restaurant+Wardha+Sevagram+Rd+near+Sewagram+Police+Station+MIDC+Sevagram+Wardha+Maharashtra+442102",
   // 8 Quick Actions (4 upar: Call, WhatsApp, Save Contact, Directions | niche active social links)
